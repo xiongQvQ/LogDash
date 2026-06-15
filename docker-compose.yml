@@ -1,0 +1,15 @@
+services:
+  logdash:
+    image: logdash:latest
+    container_name: logdash
+    ports:
+      - "8080:8080"
+    volumes:
+      - logdash_data:/data
+    environment:
+      - LOGDASH_DB_PATH=/data/logdash.db
+      - LOGDASH_LISTEN_ADDR=:8080
+    restart: unless-stopped
+
+volumes:
+  logdash_data:

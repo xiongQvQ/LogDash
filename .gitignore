@@ -1,0 +1,31 @@
+# Binaries
+/bin/
+/logwise
+
+# Frontend
+web/dist/
+web/node_modules/
+
+# Data
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Env
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+logwise.tar.gz
+dist/
